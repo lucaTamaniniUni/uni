@@ -1,0 +1,1 @@
+controllo liberazione aura: valgrind --leak-check=full ./eseguibile 
