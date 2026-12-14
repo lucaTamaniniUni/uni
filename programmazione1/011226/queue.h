@@ -1,17 +1,17 @@
 #ifndef QUEUE_H
 #define QUEUE_H
 
-struct Node
+struct NodeQ
 {
     int value;
-    Node *next;
+    NodeQ *next;
 };
 struct Queue
 {
-    Node *front;
-    Node *back;
+    NodeQ *front;
+    NodeQ *back;
 };
-typedef Node *Stack;
+typedef NodeQ *Queue;
 
 bool init(Queue &queueu);
 void deinit(Queue &queueu);

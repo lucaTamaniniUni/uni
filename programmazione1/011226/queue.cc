@@ -13,7 +13,7 @@ bool init(Queue &queueu)
 bool enqueue(Queue &queueu, int n)
 {
 
-    Node *newNode = new Node{n, queueu.front};
+    NodeQ *newNode = new NodeQ{n, queueu.front};
 
     if (isEmpty(queueu))
     {
@@ -54,7 +54,7 @@ bool dequeue(Queue &queueu, int &value)
     }
     else
     {
-        Node *topNode = queueu.front;
+        NodeQ *topNode = queueu.front;
 
         value = topNode->value;
         queueu.front = topNode->next;
